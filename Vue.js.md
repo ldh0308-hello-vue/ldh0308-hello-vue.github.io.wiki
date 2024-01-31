@@ -26,3 +26,5 @@ onMounted(() => {
 ```javascript
 Count is: {{ count }}
 ```
+
+### 텍스트 바운딩
