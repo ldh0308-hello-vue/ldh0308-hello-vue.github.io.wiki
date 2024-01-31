@@ -1,3 +1,37 @@
+
+![image](https://github.com/ldh0308-hello-vue/ldh0308-hello-vue.github.io/assets/142721325/cc957321-0afa-4b58-9303-defbb0f9d182)
+
+- 해당 코드
+```javascript
+<script setup>
+import { ref, onMounted } from 'vue'
+
+// reactive state
+const count = ref(1)
+
+// functions that mutate state and trigger updates
+function increment(){
+  //count.value = count.value + 1
+    count.value++
+}
+
+// lifecycle hooks
+onMounted(() => {
+  console.log(`The initial count is ${count.value}.`)
+})
+</script>
+
+<template>
+  <button @click="increment">Count is: {{ count }}</button>
+</template>
+
+<style scoped>
+button {
+  font-weight: bold;
+}
+</style>
+```
+
 - `ref()`
 Composition API에서 반응 상태를 선언하는 권장 방법은 다음 `ref()` 함수를 사용하는 것입니다.
 
