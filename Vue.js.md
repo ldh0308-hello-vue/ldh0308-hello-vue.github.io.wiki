@@ -61,7 +61,7 @@ onMounted(() => {
 Count is: {{ count }}
 ```
 
-### CountUp Ex
+### v-if (CountUp Ex)
 ```javascript
 <script setup>
 import { ref } from 'vue'
