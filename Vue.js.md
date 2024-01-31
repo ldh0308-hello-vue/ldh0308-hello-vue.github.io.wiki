@@ -2,8 +2,8 @@
 Composition API에서 반응 상태를 선언하는 권장 방법은 다음 `ref()` 함수를 사용하는 것입니다.
 
 ```javascript
-import { ref } from 'vue' // vue
-const count = fef(0) // 초기 값
+import { ref } from 'vue' //vue
+const count = fef(0) //초기 값
 ```
 
 - `ref()` 인수를 가져와서 속성이 있는 ref 객체 내에 래핑되어 봔환합니다. `.value`.
@@ -12,6 +12,7 @@ const count = ref(1)
 // functions that mutate state and trigger updates
 function increment(){
   count.value = count.value + 1
+  //count.value++ 도 가능
 }
 
 // lifecycle hooks
