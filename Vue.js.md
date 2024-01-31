@@ -7,6 +7,18 @@ const count = fef(0) // 초기 값
 ```
 
 - `ref()` 인수를 가져와서 속성이 있는 ref 객체 내에 래핑되어 봔환합니다. `.value`.
+```javascript
+const count = ref(1)
+// functions that mutate state and trigger updates
+function increment(){
+  count.value = count.value + 1
+}
+
+// lifecycle hooks
+onMounted(() => {
+  console.log(`The initial count is ${count.value}.`)
+})
+```
 
 ### 텍스트 보간
 - 데이터 바인딩의 가장 기본적인 형태는 "Mustache" 구문을 이용
