@@ -75,3 +75,17 @@ const counter = ref(0)
         <button @click="counter++">클릭하면 숫자 업</button>
 </template>
 ```
+### v-for (json 가져오기)
+```javascript
+<script setup>
+import { ref } from 'vue'
+import science from "./assets/science.json"
+
+const snews = ref(science.articles)
+</script>
+<template>
+        <li v-for="snews in science.articles">
+          {{ snews.title }}
+        </li>
+</template>
+```
