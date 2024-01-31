@@ -60,3 +60,18 @@ onMounted(() => {
 ```javascript
 Count is: {{ count }}
 ```
+
+### CountUp Ex
+```javascript
+<script setup>
+import { ref } from 'vue'
+
+const counter = ref(0)
+</script>
+<template>
+        {{ counter }}
+        <p v-if="counter < 5">5보다 작습니다.</p>
+        <p v-else>5와 같거나 큽니다.</p>
+        <button @click="counter++">클릭하면 숫자 업</button>
+</template>
+```
