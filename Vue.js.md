@@ -143,5 +143,21 @@ function say(message){
  <button @click="say('bye')">Say bye</button>
 </template>
 ```
+### v-model
+![image](https://github.com/ldh0308-hello-vue/ldh0308-hello-vue.github.io/assets/142721325/d08c3027-2b8a-40d9-9d81-63980d34f2b4)
+
+```javascript
+<script setup>
+import { ref } from 'vue'
+
+const message = ref('')
+</script>
+
+<template>
+  <span>Multiline message is : </span>
+  <p style="white-space: pre-line;">{{ message }}</p>
+  <textarea v-model="message" placeholder="add multiple lines"></textarea>
+</template>
+```
 
 
