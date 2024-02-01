@@ -128,3 +128,6 @@ const publishedBooksMessage = computed( () => {return author.value.books.length 
 </template>
 ```
 
+![image](https://github.com/ldh0308-hello-vue/ldh0308-hello-vue.github.io/assets/142721325/2476de93-4cc2-4027-b46e-b89babe6409e)
+
+
