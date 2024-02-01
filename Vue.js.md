@@ -91,6 +91,7 @@ const snews = ref(science.articles)
 ```
 
 ### computed
+- template 안쪽으로 들어가는 문법
 ```javascript
 <script setup>
 import { reactive, computed, ref } from 'vue'
@@ -107,6 +108,7 @@ books:[1,2,3]
 </template>          
 ```
 
+- computed 설정하여 사용하는 문법
 ```javascript
 <script setup>
 import { reactive, computed, ref } from 'vue'
