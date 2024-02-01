@@ -131,4 +131,17 @@ const publishedBooksMessage = computed( () => {return author.value.books.length 
 -ing
 ![image](https://github.com/ldh0308-hello-vue/ldh0308-hello-vue.github.io/assets/142721325/2476de93-4cc2-4027-b46e-b89babe6409e)
 
+```javascript
+<script setup>
+function say(message){
+    alert(message)
+}
+</script>
+
+<template>
+ <button @click="say('hello')">Say hello</button>
+ <button @click="say('bye')">Say bye</button>
+</template>
+```
+
 
