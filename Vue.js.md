@@ -183,3 +183,4 @@ onUpdated(() => {
 </template>
 ```
 
+이벤트는 @로 많이 
