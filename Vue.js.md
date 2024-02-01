@@ -160,4 +160,26 @@ const message = ref('')
 </template>
 ```
 
+### Lifecycle Hooks
+
+```javascript
+<script setup>
+import { ref, onUpdated, onMounted, onBeforeUpdate } from 'vue'
+const count = ref(0)
+onMounted( () => {
+        console.log('Mounted', document.getElementById('count').textContent)
+        })
+onBeforeUpdate( () => {
+        console.log('BeforeUpdate', document.getElementById('count').textContent)
+        })
+onUpdated(() => {
+  console.log('Updated', document.getElementById('count').textContent)
+})
+
+</script>
+
+<template>
+ <button id="count" @click="count++">{{ count }}</button>
+</template>
+```
 
