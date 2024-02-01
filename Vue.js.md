@@ -91,6 +91,7 @@ const snews = ref(science.articles)
 ```
 
 ### computed
+- **데이터가 바뀔 때 화면에 그려지는 무언가가 바뀔 때 사용**
 - template 안쪽으로 들어가는 문법
 ```javascript
 <script setup>
