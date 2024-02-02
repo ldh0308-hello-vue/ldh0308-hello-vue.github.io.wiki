@@ -319,3 +319,6 @@ fetchData()
     <pre v-else>{{ todoData }}</pre>
 </template>
 ```
+
+`https://jsonplaceholder.typicode.com/todos/${todoId.value}`
+Json 데이터 활용하기 사이트
