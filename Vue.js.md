@@ -267,3 +267,29 @@ fetchData()
 </template>
 ```
 
+### Watch 
+```javascript 
+async function fetchData() {
+    todoData.value = null
+        const res = await fetch(
+                `https://jsonplaceholder.typicode.com/todos/${todoId.value}`
+                )
+        todoData.value = await res.json()
+}
+fetchData()
+
+/*function get() {
+    fetchData()
+    todoId++
+}*/
+
+</script>
+
+<template>
+    <p>Todo id: {{ todoId }}</p>
+    <button @click="todoId++&&fetchData()" :disabled="!todoData">Fetch next todo</button>
+    <p v-if="!todoData">Loading...</p>
+    <pre v-else>{{ todoData }}</pre>
+</template>
+```
+
