@@ -17,12 +17,27 @@ const greet = greeting(name) // function 재정의
 <template>
   <div class="name"> {{ greet }} </div>
 </template>
-
-<style>
-  .name {
-    color: rgba(232, 232, 238, 0.91);
-  }
-</style>
 ```
 
 > 출력 `Hello, Dongs Coder3`
+
+## 버튼 생성, 클릭 시 내용 바꾸기
+
+```javascript
+<script setup>
+import { ref } from 'vue'
+
+const name = ref('Dongs Coder')
+
+const updateName = () =>{
+  name.value = 'leedonghyuk' //ref 사용 시 value 포함
+  console.log(name)
+}
+</script>
+
+<template>
+  <div class="name"> {{ name }} </div>
+  <button class="btn btn-primary" //부트스트랩 사용
+  v-on:click="updateName">Click</button>
+</template>
+```
