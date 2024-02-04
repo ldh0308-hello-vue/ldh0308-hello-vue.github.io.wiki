@@ -50,7 +50,7 @@ const name = reactive({
   name: 'dongs coder'
 })
 
-const updateName = () =>{
+const updateName = () => {
   name.name = 'leedonghyuk'
   console.log(name)
 }
