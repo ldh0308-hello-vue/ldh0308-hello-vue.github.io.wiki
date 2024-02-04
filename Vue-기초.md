@@ -50,10 +50,6 @@ const name = reactive({
   name: 'dongs coder'
 })
 
-// const greeting = (name) => {
-//   return 'Hello, ' + name
-// }
-// const greet = greeting(name)
 const updateName = () =>{
   name.name = 'leedonghyuk'
   console.log(name)
