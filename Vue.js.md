@@ -55,7 +55,7 @@ onMounted(() => {
 })
 ```
 
-### 텍스트 보간
+## 텍스트 보간
 - 데이터 바인딩의 가장 기본적인 형태는 "Mustache" 구문을 이용
 ```javascript
 Count is: {{ count }}
@@ -75,7 +75,7 @@ const counter = ref(0)
         <button @click="counter++">클릭하면 숫자 업</button>
 </template>
 ```
-### v-for (json 가져오기)
+## v-for (json 가져오기)
 ```javascript
 <script setup>
 import { ref } from 'vue'
@@ -90,7 +90,7 @@ const snews = ref(science.articles)
 </template>
 ```
 
-### computed
+## computed
 - **데이터가 바뀔 때 화면에 그려지는 무언가가 바뀔 때 사용**
 - template 안쪽으로 들어가는 문법
 ```javascript
@@ -143,7 +143,7 @@ function say(message){
  <button @click="say('bye')">Say bye</button>
 </template>
 ```
-### v-model
+## v-model
 ![image](https://github.com/ldh0308-hello-vue/ldh0308-hello-vue.github.io/assets/142721325/d08c3027-2b8a-40d9-9d81-63980d34f2b4)
 
 ```javascript
@@ -160,7 +160,7 @@ const message = ref('')
 </template>
 ```
 
-### Lifecycle Hooks
+## Lifecycle Hooks
 
 ```javascript
 <script setup>
@@ -184,7 +184,7 @@ onUpdated(() => {
 ```
 
 이벤트는 @로 많이 
-### input
+## input
 ```javascript
    <script setup>
    import { ref } from 'vue'
@@ -218,7 +218,7 @@ onUpdated(() => {
  </template>
 ```
 
-### 실습#1
+## 실습#1
 ```javascript
 <script setup>
 import { ref } from 'vue'
@@ -241,7 +241,7 @@ const list = ref([1, 2, 3])
 </template>
 ```
 
-### 실습#2
+## 실습#2
 ```javascript
 <script setup>
 import { ref, watch } from 'vue'
@@ -267,7 +267,7 @@ fetchData()
 </template>
 ```
 
-### Watch
+## Watch
 - 일반적인 방법 
 ```javascript 
 async function fetchData() {
