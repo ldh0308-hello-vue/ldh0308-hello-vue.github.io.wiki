@@ -3,8 +3,6 @@
 ```javascript
 <script setup>
 
-import { ref } from 'vue'
-
 const name = 'Dongs Coder3'
 
 const greeting = (name) => {
